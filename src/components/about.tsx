@@ -1,5 +1,4 @@
 "use client"
-
 import * as React from "react"
 import { motion } from "framer-motion"
 import { Award, Briefcase, Code2 } from "lucide-react"
